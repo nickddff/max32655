@@ -1,0 +1,34 @@
+D:/CODE/MCU/IDEvscode/TMR/build/qrcodegen.o: \
+ D:/MaximSDK/Libraries/LVGL/lvgl/src/extra/libs/qrcode/qrcodegen.c \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\assert.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\_ansi.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\newlib.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\_newlib_version.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\config.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\machine\ieeefp.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\features.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include-fixed\limits.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include-fixed\syslimits.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\limits.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\cdefs.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\machine\_default_types.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stddef.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\syslimits.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\stdlib.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\reent.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\_ansi.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_types.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\machine\_types.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\lock.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\machine\stdlib.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\alloca.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\string.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_locale.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\strings.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\string.h \
+ D:/MaximSDK/Libraries/LVGL/lvgl/src/extra/libs/qrcode/qrcodegen.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stdbool.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stdint.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\stdint.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_intsup.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_stdint.h

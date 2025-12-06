@@ -1,0 +1,32 @@
+D:/CODE/MCU/IDEvscode/TMR/build/max20303.o: \
+ D:/MaximSDK/Libraries/MiscDrivers/PMIC/max20303.c \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stdint.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\stdint.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\machine\_default_types.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\features.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\_newlib_version.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_intsup.h \
+ d:\maximsdk\tools\gnutools\10.3\arm-none-eabi\include\sys\_stdint.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stddef.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_device.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/max32655.h \
+ D:/MaximSDK/Libraries/CMSIS/5.9.0/Core/Include/core_cm4.h \
+ D:/MaximSDK/Libraries/CMSIS/5.9.0/Core/Include/cmsis_version.h \
+ D:/MaximSDK/Libraries/CMSIS/5.9.0/Core/Include/cmsis_compiler.h \
+ D:/MaximSDK/Libraries/CMSIS/5.9.0/Core/Include/cmsis_gcc.h \
+ D:/MaximSDK/Libraries/CMSIS/5.9.0/Core/Include/mpu_armv7.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/system_max32655.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_errors.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_pins.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/gpio.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/gpio_regs.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_delay.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/i2c.h \
+ d:\maximsdk\tools\gnutools\10.3\lib\gcc\arm-none-eabi\10.3.1\include\stdbool.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_sys.h \
+ D:/MaximSDK/Libraries/PeriphDrivers/Include/MAX32655/mxc_device.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/gcr_regs.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/lpgcr_regs.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/i2c_regs.h \
+ D:/MaximSDK/Libraries/CMSIS/Device/Maxim/MAX32655/Include/dma_regs.h \
+ D:/MaximSDK/Libraries/MiscDrivers/PMIC/max20303.h
