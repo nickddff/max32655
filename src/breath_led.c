@@ -3,6 +3,10 @@
 #include "tmr_function.h"
 #include "breath_led.h"
 
+
+#define HIGH_LEVEL 0
+#define LOW_LEVEL  1
+
 // 呼吸灯控制结构体
 typedef struct {
     uint32_t pwm_period;     // PWM周期
@@ -20,9 +24,9 @@ void BreathLED_Init(void)
     // 初始化呼吸灯参数
     breath_led.pwm_period = 500;    // PWM周期为1000个定时器计数 即每秒 100个周期
     breath_led.pwm_duty = 0;         // 初始占空比为0
-    breath_led.step = 20;             // 每次变化5个步长  500/5=100种亮度
+    breath_led.step = 10;             // 每次变化5个步长  500/5=100种亮度
     breath_led.direction = 0;        // 从暗开始
-    breath_led.update_rate = 2;     // 每种亮度维持5个周期
+    breath_led.update_rate = 5;     // 每种亮度维持5个周期
     breath_led.counter = 0;
     
 }
@@ -46,15 +50,31 @@ void UpdateBreathLED(void)
     }
 }
 
+uint8_t pwm_mode = HIGH_LEVEL;
+uint8_t old_pwm_mode = HIGH_LEVEL;
+
 void Breath_step(void)
 {
     static uint32_t pwm_counter = 0;
+
+
     if (pwm_counter < breath_led.pwm_duty) {
-        MXC_GPIO_OutClr(led_pin[0].port, led_pin[0].mask); // 在占空比时间内点亮LED
+       pwm_mode = HIGH_LEVEL;
     } else {
-        MXC_GPIO_OutSet(led_pin[0].port, led_pin[0].mask);// 在占空比时间外熄灭LED
+        pwm_mode = LOW_LEVEL;
     }
-    
+    if (old_pwm_mode != pwm_mode)
+    {
+        old_pwm_mode = pwm_mode;
+        if(pwm_mode == HIGH_LEVEL)
+        {
+            MXC_GPIO_OutClr(led_pin[0].port, led_pin[0].mask); // 在占空比时间内点亮LED     
+        }
+        else{
+            MXC_GPIO_OutSet(led_pin[0].port, led_pin[0].mask);// 在占空比时间外熄灭LED
+        }
+    }
+       
     pwm_counter++;
     if (pwm_counter >= breath_led.pwm_period) {
         pwm_counter = 0;  // 重置PWM计数器

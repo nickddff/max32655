@@ -234,7 +234,7 @@ static void hline(int x0, int x1, int y, int color)
         write_data(color & 0xff);
     }
 
-    WindowMax();
+    //WindowMax();
     return;
 }
 
@@ -694,7 +694,6 @@ void MXC_TFT_FillRect(area_t *area, int color)
 void MXC_TFT_WritePixel(int pixelX, int pixelY, int pixelX_2, int pixelY_2, uint16_t *color)
 {
     __disable_irq();
-
     pfillrect(pixelX, pixelY, pixelX_2, pixelY_2, color);
     __enable_irq();
 }

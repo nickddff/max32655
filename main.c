@@ -45,46 +45,77 @@
 #include "breath_led.h"
 #include "tft_ili9341.h"
 #include "lv_app.h"
+#include "adc_init.h"
+#include "MultiTimer.h"
 
 // *****************************************************************************
 
 PRINT_BUFFER print_buffer = {0};
 
+volatile uint64_t system_tick = 0;  
+
+MultiTimer timer_20ms;
+MultiTimer timer_500ms;
+
+uint64_t PlatformTicksGetFunc(void)
+{
+    uint64_t tick;
+    __disable_irq();
+    tick = system_tick;
+    __enable_irq();
+    return tick;
+}
+
+void timer20_callback(MultiTimer* timer, void* userData)
+{
+    lv_task_handler();
+    multiTimerStart(&timer_20ms, 20, timer20_callback, NULL);
+}
+
+void timer500_callback(MultiTimer* timer, void* userData)
+{
+    adc_read_handle();
+    multiTimerStart(&timer_500ms, 500, timer500_callback, NULL);
+}
 
 int main(void)
-
-
 {
     //Exact timer operations can be found in tmr_utils.c
 
     printf("Timer 1 is configured as 16-bit timer used in continuous mode\n");
     BreathLED_Init();
-
+    TMR1_Init();
+    
+    TMR3_Int();
+    multiTimerInstall(PlatformTicksGetFunc);
+    multiTimerStart(&timer_20ms, 20, timer20_callback, NULL);
+    multiTimerStart(&timer_500ms, 500, timer500_callback, NULL);
 
     lv_init();
     lv_port_disp_init();
-    
 
-    // lv_obj_t * label = lv_label_create(lv_scr_act());
-    // lv_label_set_text(label, "Hello LVGL!");
-    // lv_obj_align(label, LV_ALIGN_CENTER, 0, 0);
     create_adc_labels();
-    
-    TMR1_Init();
-    TMR3_Int();
-    
-    // LCD_Init();
-    // Test_draw();
+    init_adc_channels();
 
     while (1) {
 
-        lv_task_handler();
-        if (print_buffer.print_flag == 1)
-        {
-            print_buffer.print_flag = 0;
-            printf("isr:%s\n",print_buffer.buffer);
-        }
+        multiTimerYield();
     }
     
+}
+
+/********************* interrupt ************************/
+void ContinuousTimerHandler(void)
+{
+    // Clear interrupt
+    MXC_TMR_ClearFlags(CONT_TIMER);
+    Breath_step(); 
+}
+
+void PrecisionPeriodHandler(void)
+{
+    lv_tick_inc(1);
+    system_tick++;
+    MXC_TMR_ClearFlags(PRECISION_TMR);
 }
 

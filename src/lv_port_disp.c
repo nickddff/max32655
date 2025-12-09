@@ -161,7 +161,7 @@ static void disp_flush(lv_disp_drv_t * disp_drv, const lv_area_t * area, lv_colo
         int32_t x;
         int32_t y;
 
-        MXC_TFT_WritePixel(area->x1, area->y1, area->x2, area->y2, color_p);
+        MXC_TFT_WritePixel(area->x1, area->y1, area->x2, area->y2, &(color_p->full));
         // for(y = area->y1; y <= area->y2; y++) {
         //     for(x = area->x1; x <= area->x2; x++) {
         //         /*Put a pixel to the display. For example:*/

@@ -55,7 +55,7 @@ void create_adc_labels(void) {
 
     // 创建ADC1标题
     label_adc1_title = lv_label_create(lv_scr_act());
-    lv_label_set_text(label_adc1_title, "ADC Channel 1:");
+    lv_label_set_text(label_adc1_title, "Channel 1:");
     //lv_obj_add_style(label_adc1_title, &title_style, 0);
     lv_obj_align(label_adc1_title, LV_ALIGN_TOP_LEFT, 20, 40);
 
@@ -68,7 +68,7 @@ void create_adc_labels(void) {
 
     // 创建ADC2标题
     label_adc2_title = lv_label_create(lv_scr_act());
-    lv_label_set_text(label_adc2_title, "ADC Channel 2:");
+    lv_label_set_text(label_adc2_title, "Channel 2:");
     //lv_obj_add_style(label_adc2_title, &title_style, 0);
     lv_obj_align(label_adc2_title, LV_ALIGN_TOP_LEFT, 20, 150);
 
@@ -83,5 +83,17 @@ void create_adc_labels(void) {
     //create_adc_chart();
 }
 
+static char adc1_str[30], adc2_str[30];
 
+void update_adc_with_filter(float fadc1, float fadc2) {
 
+    snprintf(adc1_str, sizeof(adc1_str), 
+            "ADC1: %.3f V\n", fadc1);
+    lv_label_set_text(label_adc1, adc1_str);
+    
+    
+    snprintf(adc2_str, sizeof(adc2_str), 
+            "VCOREA: %.3f V\n",fadc2);
+    lv_label_set_text(label_adc2, adc2_str);
+
+}

@@ -299,4 +299,5 @@ D:/CODE/MCU/IDEvscode/TMR/build/main.o: main.c \
  D:/MaximSDK/Libraries/LVGL/lvgl/src/extra/widgets/imgbtn/lv_imgbtn.h \
  d:\maximsdk\libraries\lvgl\lvgl\src\lvgl.h \
  D:/MaximSDK/Libraries/LVGL/lvgl/src/extra/widgets/span/lv_span.h \
- d:\maximsdk\libraries\lvgl\lvgl\src\lvgl.h include/tmr_function.h
+ d:\maximsdk\libraries\lvgl\lvgl\src\lvgl.h include/tmr_function.h \
+ include/adc_init.h include/MultiTimer.h
